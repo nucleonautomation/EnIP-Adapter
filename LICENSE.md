@@ -1,6 +1,6 @@
 ## Experimental License
 
-Copyright (c) 2024 Nucleon Automation
+Copyright (c) 2026 Nucleon Automation
 All rights reserved.
 
 Permission is hereby granted to use and evaluate this software in binary form only for student, academic, research, and internal research and development (R&D) purposes, subject to the following conditions:

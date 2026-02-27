@@ -5,7 +5,7 @@
 ### 1. Imports & Setup
 
 ```python
-from EnIP import Adapter
+import Adapter
 import os
 import time
 from random import randint as R
@@ -16,7 +16,7 @@ from random import randint as R
 ```python
 Running = False
 
-Output_Data = {'A': [], 'B': []}
+Output_Data = {}
 
 def Log():
     global Running
