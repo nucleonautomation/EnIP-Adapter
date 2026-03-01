@@ -1,5 +1,10 @@
 # Change Log
 
+## V(0.3.0)
+- EnIP Optimization For Better Use OF ThreadFree Python & For ODVA Complience
+- EnIP Setup Add Method, Arg Names Changed For Better Understanding
+- EnIP Bugfixes Related TO QoS & Timeout Settings
+
 ## V(0.2.0)
 - Adapter Optimization & CIP Broadcast Device Search Added
 - Different Trigegr Styles, Cyclic & COS.

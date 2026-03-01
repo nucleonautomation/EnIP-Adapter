@@ -55,8 +55,8 @@ Adapter.Register('Reset', Config)
 Adapter.Register('LED', Config)
 Adapter.Register('LLDP', Config)
 Adapter.Register('QoS', Config)
-Adapter.Add(Name='A', Datatype='UDINT', Inputs=6, Outputs=6, Configs=6, Input_Instance=100, Output_Instance=101, Config_Instance=102, Input_Only_Instance=111, Listen_Only_Instance=112, Inhibit=False, Receive_Header=True, Send_Header=True, Run=True)
-Adapter.Add(Name='B', Datatype='USINT', Inputs=64, Outputs=64, Configs=32, Input_Instance=150, Output_Instance=151, Config_Instance=152, Input_Only_Instance=161, Listen_Only_Instance=162, Inhibit=False, Receive_Header=False, Send_Header=False, Run=True)
+Adapter.Add(Name='A', Datatype='UDINT', T_O_Length=4, O_T_Length=8, Config_Length=6, T_O_Instance=100, O_T_Instance=101, Config_Instance=102, Input_Only_Instance=111, Listen_Only_Instance=112, Inhibit=False, O_T_Header=True, T_O_Header=True, Run=True)
+Adapter.Add(Name='B', Datatype='USINT', T_O_Length=64, O_T_Length=64, Config_Length=32, T_O_Instance=150, O_T_Instance=151, Config_Instance=152, Input_Only_Instance=161, Listen_Only_Instance=162, Inhibit=False, O_T_Header=False, T_O_Header=False, Run=True)
 ```
 
 ### 4. Start & Runtime Loop
@@ -66,6 +66,6 @@ Adapter.Start()
 
 while True:
     time.sleep(0.01)
-    Adapter.Write('A', Random_List(6, 1, 30))
-    Adapter.Write('B', Random_List(64, 2, 60))
+    Adapter.Write('A', Random_List(4, 1, 10))
+    Adapter.Write('B', Random_List(64, 11, 20))
 ```
