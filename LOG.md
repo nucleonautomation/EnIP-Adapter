@@ -1,5 +1,13 @@
 # Change Log
 
+## V(0.5.0)
+- EnIP Large Forward Open Bug Fixes
+- EnIP Update Function To Change Adapter Configs When Inhibited
+- EnIP Listen_Only & Input_Only Bug Fixes
+- EnIP Adapter Electronic Keying Bug Fix
+- EnIP Remove Unwanted State Variables
+- EnIP Adapter Pre-Start T->O Loop
+
 ## V(0.4.0)
 - EnIP Watchdog Optimizations
 - EnIP Separate Sockets For UDP Tx & Rx
