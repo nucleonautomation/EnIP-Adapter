@@ -1,5 +1,10 @@
 # Change Log
 
+## V(0.7.0)
+- EnIP Threaded Async Log
+- EnIP CIP Common Errors/Faults Bug Fixes
+- EnIP Added Owner Redundant, Variable Size & Priority
+
 ## V(0.6.0)
 - Folder Restructure
 - Added Support For ARM64 Architecture
